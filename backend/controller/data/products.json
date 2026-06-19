@@ -1,0 +1,79 @@
+[
+  {
+    "name": "OPPO F25 Pro 5G",
+    "price": 299.99,
+    "description": "OPPO F25 Pro 5G Smartphone with AMOLED Display and 128GB Storage",
+    "ratings": 4.1,
+    "images": [{ "image": "/images/products/1.jpg" }],
+    "category": "Mobiles",
+    "seller": "OPPO Store",
+    "stock": 20,
+    "numOfReviews": 45
+  },
+  {
+    "name": "Apple Watch Series 9",
+    "price": 399.99,
+    "description": "Apple Watch Series 9 Smartwatch with Health and Fitness Tracking",
+    "ratings": 4.6,
+    "images": [{ "image": "/images/products/2.jpg" }],
+    "category": "Wearables",
+    "seller": "Apple Store",
+    "stock": 15,
+    "numOfReviews": 82
+  },
+  {
+    "name": "ASUS Vivobook 15",
+    "price": 649.99,
+    "description": "ASUS Vivobook 15 Laptop with Intel Core i5 Processor and 512GB SSD",
+    "ratings": 4,
+    "images": [{ "image": "/images/products/3.jpg" }],
+    "category": "Laptops",
+    "seller": "ASUS Store",
+    "stock": 10,
+    "numOfReviews": 34
+  },
+  {
+    "name": "Samsung Wireless Neckband",
+    "price": 49.99,
+    "description": "Samsung Bluetooth Wireless Neckband Earphones",
+    "ratings": 4,
+    "images": [{ "image": "/images/products/4.jpg" }],
+    "category": "Audio",
+    "seller": "Samsung Store",
+    "stock": 25,
+    "numOfReviews": 58
+  },
+  {
+    "name": "Nike Running Shoes",
+    "price": 89.99,
+    "description": "Nike Lightweight Running Shoes for Daily Training",
+    "ratings": 4.2,
+    "images": [{ "image": "/images/products/5.jpg" }],
+    "category": "Footwear",
+    "seller": "Nike Store",
+    "stock": 30,
+    "numOfReviews": 67
+  },
+  {
+    "name": "Acer Aspire 5",
+    "price": 599.99,
+    "description": "Acer Aspire 5 Laptop with AMD Ryzen Processor",
+    "ratings": 4.6,
+    "images": [{ "image": "/images/products/6.jpg" }],
+    "category": "Laptops",
+    "seller": "Acer Store",
+    "stock": 12,
+    "numOfReviews": 29
+  },
+  {
+    "name": "HP 15s Laptop",
+    "price": 699.99,
+    "description": "HP 15s Thin and Light Laptop with Intel Core i5",
+    "ratings": 3.9,
+    "images": [{ "image": "/images/products/7.jpg" }],
+    "category": "Laptops",
+    "seller": "HP Store",
+    "stock": 8,
+    "numOfReviews": 21
+  }
+]  
